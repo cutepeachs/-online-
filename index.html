@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f2e9" />
+  <meta name="description" content="我不是为了完成任务才活着。任务、等级和奖励，是为了让我更喜欢自己的生活。" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>地球 Online · 我的人生，由我自己经营</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="地球 Online 首页"><span class="brand-orb">🌏</span><span>EARTH <b>ONLINE</b></span></a>
+      <div class="top-actions"><span class="server-pill" id="cloud-pill"><i></i> 正在载入本机资料…</span><button class="icon-button" id="settings-open" aria-label="设置">⚙</button></div>
+    </header>
+
+    <main id="app-main"></main>
+
+    <nav class="bottom-nav" aria-label="主导航">
+      <button class="nav-item active" data-page="home"><span>⌂</span>主页</button>
+      <button class="nav-item" data-page="character"><span>♙</span>角色</button>
+      <button class="nav-item nav-add" data-action="quick-add" aria-label="新增人生记录"><span>＋</span></button>
+      <button class="nav-item" data-page="map"><span>▦</span>地图</button>
+      <button class="nav-item" data-page="archive"><span>▤</span>档案</button>
+    </nav>
+  </div>
+
+  <dialog id="modal" class="modal"><div id="modal-content"></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="storage.js"></script>
+  <script src="calendar.js"></script>
+  <script src="cloud.js"></script>
+  <script src="wardrobe-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
